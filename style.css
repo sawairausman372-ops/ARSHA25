@@ -1,0 +1,87 @@
+:root {
+  --blue-color: rgb(55, 81, 126);
+}
+.hero {
+  background-color: var(--blue-color);
+}
+.hero a {
+  color: white !important;
+}
+.dropdown-menu a {
+  color: black !important;
+}
+.arsha img {
+  animation: move 3s ease-in-out infinite alternate;
+}
+@keyframes move {
+  from {
+    transform: translatey(0);
+  }
+  to {
+    transform: translatey(50px);
+  }
+}
+.text-blue {
+  color: var(--blue-color) !important;
+}
+.gray {
+  width: 150px;
+  height: 1px;
+  border-radius: 10px;
+  background-color: lightgrey;
+  margin: 0.5rem auto;
+  position: relative;
+}
+.blue {
+  width: 50%;
+  height: 2px;
+  background-color: var(--bs-info);
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.text-sm {
+  font-size: 0.7rem !important;
+}
+.text-md {
+  font-size: 0.95rem !important;
+}
+.service-card h5 {
+  transition: all 0.3s;
+}
+
+.service-card {
+  transition: all 0.3s;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+}
+
+.service-card:hover h5 {
+  color: var(--bs-info) !important;
+}
+.work-card {
+  overflow: hidden;
+}
+
+.work-card img,
+.card-content {
+  transition: all 0.5s;
+}
+
+.work-card:hover img {
+  transform: scale(1.1);
+}
+.work-card:hover .card-content {
+  transform: translatey(-20px);
+}
+.image-section {
+  background: linear-gradient(
+      to right,
+      rgb(55, 81, 126, 0.5),
+      rgb(55, 81, 126, 0.7)
+    ),
+    url("https://themewagon.github.io/arsha/assets/img/bg/bg-8.webp");
+}
